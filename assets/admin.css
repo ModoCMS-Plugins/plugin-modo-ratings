@@ -1,0 +1,168 @@
+.mrt-admin .mrt-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 0 18px;
+}
+
+.mrt-admin .mrt-tab {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    border: 1px solid var(--border-color, #334155);
+    border-radius: 8px;
+    color: var(--text-main, inherit);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.mrt-admin .mrt-tab.is-active {
+    background: var(--primary, #2563eb);
+    border-color: var(--primary, #2563eb);
+    color: #fff;
+}
+
+.mrt-admin .mrt-notice {
+    padding: 11px 14px;
+    margin: 0 0 16px;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary, #2563eb);
+    background: var(--bg-card, rgba(148, 163, 184, .08));
+    font-size: 13px;
+}
+
+.mrt-admin .mrt-notice--success {
+    border-left-color: var(--success, #16a34a);
+}
+
+.mrt-admin .mrt-notice--error {
+    border-left-color: var(--danger, #dc2626);
+}
+
+.mrt-admin .mrt-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.mrt-admin .mrt-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px;
+}
+
+.mrt-admin .mrt-stat__value {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.mrt-admin .mrt-stat__label {
+    color: var(--text-muted, #94a3b8);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+}
+
+.mrt-admin .mrt-table-card {
+    padding: 18px;
+}
+
+.mrt-admin .mrt-table-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.mrt-admin .mrt-table-head h2 {
+    margin: 0;
+    font-size: 15px;
+}
+
+.mrt-admin .mrt-table-wrap {
+    overflow-x: auto;
+}
+
+.mrt-admin .mrt-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.mrt-admin .mrt-table th,
+.mrt-admin .mrt-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border-subtle, rgba(148, 163, 184, .18));
+    text-align: left;
+    vertical-align: top;
+}
+
+.mrt-admin .mrt-table th {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: var(--text-muted, #94a3b8);
+}
+
+.mrt-admin .mrt-table code {
+    font-size: 11px;
+    color: var(--text-muted, #94a3b8);
+    word-break: break-all;
+}
+
+.mrt-admin .mrt-btn-xs {
+    padding: 5px 9px;
+    font-size: 11px;
+}
+
+.mrt-admin .mrt-muted {
+    color: var(--text-muted, #94a3b8);
+    font-size: 12px;
+}
+
+.mrt-admin .mrt-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.mrt-admin .mrt-color {
+    max-width: 90px;
+    padding: 3px;
+    height: 42px;
+}
+
+.mrt-admin .mrt-help h2 {
+    font-size: 15px;
+    margin: 18px 0 8px;
+}
+
+.mrt-admin .mrt-help h2:first-child {
+    margin-top: 0;
+}
+
+.mrt-admin .mrt-help pre {
+    padding: 12px;
+    overflow-x: auto;
+    border-radius: 8px;
+    background: var(--bg-input, rgba(15, 23, 42, .06));
+    font-size: 12px;
+}
+
+.mrt-admin .mrt-settings {
+    padding: 20px;
+    max-width: 860px;
+}
+
+@media (max-width: 720px) {
+    .mrt-admin .mrt-cards,
+    .mrt-admin .mrt-grid {
+        grid-template-columns: 1fr;
+    }
+}
