@@ -7,6 +7,7 @@
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-ratings
  * Text Domain: modo-ratings
+ * Credits: GS Ratings by risingisland (functional inspiration).
  *
  * @package ModoRatings
  */

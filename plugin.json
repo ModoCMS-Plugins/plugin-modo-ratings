@@ -10,10 +10,27 @@
   "license": "MIT",
   "description": "Gwiazdki, kciuki i oceny plus/minus dla stron, wpisów i dowolnych elementów — bez logowania, z ochroną przed wielokrotnym głosowaniem i schema.org AggregateRating.",
   "description_en": "Stars, thumbs and plus/minus ratings for pages, posts and custom elements — guest voting, duplicate protection and schema.org AggregateRating.",
-  "languages": ["pl", "en"],
-  "tags": ["ratings", "reviews", "stars", "feedback", "schema"],
+  "languages": [
+    "pl",
+    "en"
+  ],
+  "tags": [
+    "ratings",
+    "reviews",
+    "stars",
+    "feedback",
+    "schema"
+  ],
   "requires": {
     "php": ">=8.0",
     "modo": ">=3.0"
-  }
+  },
+  "credits": [
+    {
+      "name": "GS Ratings",
+      "author": "risingisland",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Ratings",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ]
 }

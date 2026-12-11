@@ -168,6 +168,10 @@ odświeżenia cache. Reset głosów czyści cache.
 
 ---
 
+## Inspiracja
+
+- **GS Ratings** — **risingisland**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Ratings). Inspiracja funkcjonalna; implementacja dla Modo CMS została napisana od zera i nie kopiuje kodu oryginału.
+
 ## 10. Licencja
 
 MIT — szczegóły w pliku [LICENSE](LICENSE).

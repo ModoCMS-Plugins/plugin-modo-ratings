@@ -167,6 +167,10 @@ refreshes. Resetting votes purges the page cache.
 
 ---
 
+## Credits
+
+- **GS Ratings** — **risingisland**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Ratings). Functional inspiration only; the Modo CMS implementation was written independently and does not copy the original code.
+
 ## 10. License
 
 MIT — see [LICENSE](LICENSE).
